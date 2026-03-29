@@ -15,9 +15,9 @@ class GupshupService
 
     public function __construct()
     {
-        $this->baseUrl    = config('gupshup.base_url');
-        $this->userId     = config('gupshup.userid');
-        $this->password   = config('gupshup.password');
+        $this->baseUrl    = config('gupshup.base_url', '');
+        $this->userId     = config('gupshup.userid', '');
+        $this->password   = config('gupshup.password', '');
         $this->driver     = config('gupshup.driver', 'gupshup');
         $this->logChannel = config('gupshup.log_channel');
 
